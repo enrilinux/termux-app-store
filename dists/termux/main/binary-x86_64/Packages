@@ -4,10 +4,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/ani-cli_4.13_x86_64.deb
-Size: 9288
-MD5sum: e8e9883d862703df0192612bf799a884
-SHA1: 43b9e41bdb3f17a5318718e65e2031cfff0683f2
-SHA256: fcd02f332724da8589d9c904cee8631d803334c3f55561fd6aa9c4f9fbbe90d0
+Size: 9286
+MD5sum: 494bfdfc62cb17060d99b15b5c108114
+SHA1: 0e81946ad923c0f6987e6306d360209081be805f
+SHA256: 64ce4d1b2f3de73a49f44fbfa07df6f9cf878acfbedcaee987e494dca5242af1
 Description: A cli tool to browse and play anime
 
 Package: aura
@@ -16,10 +16,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/aura_0.10.0_x86_64.deb
-Size: 81246
-MD5sum: 60a18c1c6c224cf5d05ea88563233e95
-SHA1: 5f72a7d1d5551a700190759e9fd8eedf808320a2
-SHA256: f7f668afdfce188cc4344c1239f7a15a482e28b9c131f0c89664bd8f882a26d6
+Size: 73494
+MD5sum: 529871a007ce96ad123d24b909b2ecfa
+SHA1: d66c8c877311843558ab4865936ad5bd1ad6ba61
+SHA256: d21f0e46e7aa6f15cb346cdd265aae7a53c7495740e50eda7d3a2973278084bb
 Description: Adaptive Unified Runtime Assistant
 
 Package: auxscan
@@ -28,10 +28,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/auxscan_0.0.0+4551c2f_x86_64.deb
-Size: 4192
-MD5sum: dc7d398973ad2a4ee25a97b5c65c690d
-SHA1: 322ac9dd79dcdf56946a9ab01c94d85db263acd5
-SHA256: 15e0ef0e2e226219847348b580e100461847b9b899d412cb7eba5871b5ed7d82
+Size: 4190
+MD5sum: 6f0e57d42ec74c3f21d95b0a6a12dcca
+SHA1: 423153b502f2b90a81c774997ae1ae5d73eef21f
+SHA256: 43eda69448ed163ea27841fec6a481105142ec5061e8a5589cf4a716c335253c
 Description: Vulnerability Scanner to automate certain tasks
 
 Package: auxscan
@@ -53,10 +53,10 @@ Maintainer: djunekz
 Installed-Size: 231 kB
 Homepage: https://github.com/djunekz/bashxt
 Filename: pool/main/bashxt_3.0_x86_64.deb
-Size: 4942
-MD5sum: 6043c813d3280e93d9fdd842a4341028
-SHA1: 6dd23d7d8b68fb72d2fad709bfa7a300e75565c3
-SHA256: 98f094b6418f4e5800b16f489fa28ea801d0d56f07a76b2576c685b5fb687e31
+Size: 4936
+MD5sum: 700da16d1063f654383374eec9e2cfd5
+SHA1: 7221595034798e4879cc8f5bbbf9924e008f1419
+SHA256: 348dd6957c0df459b7b4cbc8e1d19cd716e488e0629f7b5a05e4c7d0bf4057ca
 Description: Simple tool information command basic for beginner
 
 Package: basic
@@ -66,10 +66,10 @@ Maintainer: @termux-app-store
 Installed-Size: 
 Depends: python
 Filename: pool/main/basic_1.2.0_x86_64.deb
-Size: 31932
-MD5sum: 74535cf5d559906efb0f3336245bc035
-SHA1: f2d33a49c534d22cff01b820fec526c0899c46c7
-SHA256: b9013f3cc95d195881c61812a49158c42323e43c4b882acb151da29c3a8fa3a3
+Size: 31928
+MD5sum: 646b3078edeaabfbf3483d602695affd
+SHA1: af21638fefa9e6250118cbbc2e9f5a82bb64ca96
+SHA256: c90c1404bc72af335e1ae2c8f0bd5f3e476cc633c2699abfdde552c9f98e6c1b
 Description: Simulator Terminal learning basic command for beginner
 
 Package: baxter
@@ -78,10 +78,10 @@ Architecture: x86_64
 Maintainer: @djunekz
 Installed-Size: 
 Filename: pool/main/baxter_1.2.4_x86_64.deb
-Size: 2428
-MD5sum: 8c9e85884c0fb55c887a0db709243b2e
-SHA1: 45653bef0aefced8c442be96a8774677410f6eb9
-SHA256: 3f364bf5a57663575f5848e63a16ffcffffc748337321ad40421aca5bddc0586
+Size: 2430
+MD5sum: c7d259f5c7171f15d6605ce114ca53ba
+SHA1: 979ccb1ebd76ac9199658e83e518969abc9e4c51
+SHA256: 80881b537e2ba55e562959adc7f20e4db81bdeaa1f3149fdd1f8e812bcd795fd
 Description: Encrypt and decrypt files termux
 
 Package: bing-ip2hosts
@@ -90,10 +90,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/bing-ip2hosts_1.0.5_x86_64.deb
-Size: 5262
-MD5sum: fd1eb1447e0a4ba9277a8683fd19c3ca
-SHA1: a8754ee5c2158f6089715e501c2b211146a54fae
-SHA256: 748807654b4dff9dd846c763ee716c04770f37b601c31263348dca38623104c0
+Size: 5264
+MD5sum: d9e10f91e13c6b1ac55958923e7a2806
+SHA1: ca4b5771d64dff9be0c17f580c74ae69faac9b88
+SHA256: 5be5d6ae7444257126292e4cdd443eb36a88fb170d0501387814746539b3892b
 Description: bingip2hosts is a Bing.com web scraper that discovers websites by IP address
 
 Package: bower
@@ -102,10 +102,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/bower_1.8.12_x86_64.deb
-Size: 210168
-MD5sum: 25ee4f5e3bc1efa919f5ef6794ed73e1
-SHA1: a0672a5c91bf01638b218db71bce81209e568ff3
-SHA256: a42440700163114e4600017086fb2dea3f15c2a27f4e23e496a84b0a6ff6ddeb
+Size: 210278
+MD5sum: 88b8a87e72839430bedbcfd5bfe1e5cb
+SHA1: 493a55c5e32503f1c00441c3f885cdcc3a509b4e
+SHA256: 3b6c4f30d2bb8c32ee040a1668086639d947f85e16c73a48f57589049527b511
 Description: A package manager for the web
 
 Package: clickjacking-tester
@@ -114,10 +114,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/clickjacking-tester_0.0.0+d75d5fc_x86_64.deb
-Size: 19088
-MD5sum: 75be9c876f3e95fcb013de9a6b87884c
-SHA1: 80a059380f27a2359d88248f817c3fdbfcc6d66b
-SHA256: a3445cc7f947057f0fc232c155cfdccddd4f4222846d06506fcc710998637152
+Size: 19086
+MD5sum: cedb3a6095ececc841b2e87be4103709
+SHA1: 8eb67adca08ed667feebb2a920d91164fc70bf10
+SHA256: 30609aa885cc969a9191e3d6d63a0d4d3f936598b44d02ce9fd2203e4d26538e
 Description: A python script designed to check if the website if vulnerable of clickjacking and create a poc
 
 Package: clickjacking-tester
@@ -139,9 +139,9 @@ Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/cloudflair_0.0.0+13e3d80_x86_64.deb
 Size: 7952
-MD5sum: 705e10decc37c659624e8d7366a914d9
-SHA1: e57c85c8942c685624b5063d4156e4dcc996eb67
-SHA256: 316462e708025b1c9e293fe599c1bbc4185a45209b75b58baf0f7fcd5b92e436
+MD5sum: f718c3fbffd345ce5acb85349aa74961
+SHA1: 51b7ad1ea08aa452d87ac3fd4287aff7e677a4f9
+SHA256: 99a9aa8f747b0db3e984d794de19d8654a9bf7171b42aab8cb7d1d768733b6c5
 Description: 🔎 Find origin servers of websites behind CloudFlare by using Internet-wide scan data from Censys.
 
 Package: cloudflair
@@ -162,10 +162,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/cmseek_1.1.3_x86_64.deb
-Size: 99718
-MD5sum: 2d5d1d5249a9907e057321cb399b3fbd
-SHA1: ad69b7fdaaba5a65ef66a89ac5b9177a67c86bbe
-SHA256: 5931c79e11f1d1f2d2a534a5379846b6998717b13de958f41294e0201d463d8c
+Size: 99714
+MD5sum: 9c61c02b70f90bf3155bd661075620c8
+SHA1: fdcca937bd9f59583114e89a11b4fb4345dbc2d6
+SHA256: eb4bf86879a5ad74ffb4b8ba15438fbb069fdf422eaf1fd0ccf183a4ddb32fe1
 Description: CMS Detection and Exploitation suite - Scan WordPress, Joomla, Drupal and over 180 other CMSs
 
 Package: cmsmap
@@ -174,10 +174,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/cmsmap_0.0.0+59dd0e2_x86_64.deb
-Size: 389386
-MD5sum: 8dac70f6bd06ac372b9afa48330210cd
-SHA1: 89a108e25a3a64c6ef987d553c36f641c88ecd2e
-SHA256: f114ae78ab8e2b106a8105e788405fcd6c54265abb20e1a50b7794e806349d2f
+Size: 389392
+MD5sum: d160b3b2e4b19c31fa38855333cdfbb5
+SHA1: f375bcccc459bc5ffa73e94f7738cd986bf8ba59
+SHA256: 66a8c5b6097b3c8dfc9ace176b9d856cc04642c3b59ac341485dced29a724307
 Description: CMSmap is a python open source CMS scanner that automates the process of detecting security flaws of the most popular CMSs.
 
 Package: cmsmap
@@ -198,10 +198,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/commix_4.1_x86_64.deb
-Size: 176540
-MD5sum: ece07b3fd69a03d15e5780ca954a483e
-SHA1: 7f8a9b60bd967021daf6c37379088f1437d28dfb
-SHA256: 3a6c0ac9872c3b79a8d9bc057dba6e36b45f03d9b3909156df7841e8234d1262
+Size: 176578
+MD5sum: d20151dd4699ec3388fcf087d681721b
+SHA1: 8494ed893bcc775e2ef141445b25d7fcea25689c
+SHA256: 78f35e3ef27be0bd0bb1921012c28a49b1ecd49a2c5ce87814ec9b86899f3e13
 Description: Automated All-in-One OS Command Injection Exploitation Tool
 
 Package: crowbar
@@ -210,10 +210,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/crowbar_4.2_x86_64.deb
-Size: 343296
-MD5sum: d259ec5ec97b1ff8a6b2e53c5a75b801
-SHA1: 6f02ab080a724199d53266cdc7cee0cdeccc02a4
-SHA256: 99779646c8bf0f00b0abdae7ad2f1f8d9b9ff16ef4b8278920f5d4436a52e56a
+Size: 343294
+MD5sum: 73d9c4742449457a11042a47b5a7420d
+SHA1: e03241e3f1da96746eafc540554f276d356d894c
+SHA256: 7f72846126ebb61593489db140e7337d6dd332b66ce8b7bf56338081810b3f9c
 Description: Crowbar is brute forcing tool that can be used during penetration tests. It is developed to support protocols that are not currently supported by thc-hydra and other popular brute forcing tools.
 
 Package: cupp
@@ -222,10 +222,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/cupp_0.0.0+616a7b0_x86_64.deb
-Size: 2113032
-MD5sum: 6a4f4387b80e730f69c2486d1abd0a05
-SHA1: 1597e57999d8d2718df6e70b4b425561daf90144
-SHA256: cc17ab221304c1006d1be2740aefeea0a2e4566152f7d966df7019bc6553083f
+Size: 2112940
+MD5sum: 579f5852d215f81fcfa1d1305af3bb61
+SHA1: 4abf4c8db5257b16c7d4acb92501d4625e06f614
+SHA256: 5ec6d81067e403ac1310e235ce5beb283c8de3dfcef7ed769d7836ccdb9b9970
 Description: cupp — auto-packaged by termux-build-init
 
 Package: cupp
@@ -246,10 +246,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/cybertuz_1.0.2-1_x86_64.deb
-Size: 116838
-MD5sum: ad1c3940b53ad7975a8f4fb5e727eda2
-SHA1: e3791d7407c33c1931be19d94672c09e0b035d8f
-SHA256: 9ac634a61db6cddf076e0da736cc75097166723f68faddba59dff562d50ad96b
+Size: 116810
+MD5sum: 66eb03ef468439d426b593af5e9c8cd6
+SHA1: a480538f7700a470dc82322ad649b9abfc34c2a3
+SHA256: 58c0bbd9902164b8c940d92b942725d642197ec07f7423c0fba3acfb70755615
 Description: Comprehensive Educational Learning Platform for Termux
 
 Package: djangohunter
@@ -258,10 +258,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/djangohunter_0.0.0+a5a715e_x86_64.deb
-Size: 4950
-MD5sum: 0798304548a44dac89cc491b4c68dfa0
-SHA1: 108968c8b6af1bf44b899afef9ce9e8e3210c02f
-SHA256: 1b91dcd35411eed5e25eda4c714fa87aebcbd21896a2d543d08411fbc9d56db3
+Size: 4954
+MD5sum: 2f14b5f819417df9830fd698d628f12b
+SHA1: 558d639ef13ef39fef6c8808c1385f41b9ac4218
+SHA256: a2b53910d7ea36d95dd8f7d4f92aefaff4910d9766574d52d8041db0dfeaff24
 Description: djangohunter — auto-packaged by termux-build-init
 
 Package: djangohunter
@@ -282,10 +282,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/dnsrecon_1.6.0_x86_64.deb
-Size: 561694
-MD5sum: 3b42bb5593a5b2a51ef86ea6bc3f65e9
-SHA1: 4948219f3ca3e11adadfc5f3f330dbedbc3dff5e
-SHA256: 779e8f8648b9cabed9e28b08a29711977511ad0e5b8e5608289b799b0330ba0d
+Size: 561750
+MD5sum: b981fabe81a5f152a590cbc8fc759aea
+SHA1: 4f0fa2b5a22bc08f3843914e4ebe1dafb0fafa9a
+SHA256: 91a355909ce4a1924be9fc035b967933744972779cec28b7ea75cb710c35aeb5
 Description: DNS Enumeration Script
 
 Package: doona
@@ -294,10 +294,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/doona_0.0.0+7a4796c_x86_64.deb
-Size: 24444
-MD5sum: 615101462b4f769c75503cabc8dc8cd8
-SHA1: a832c681ea973b5a6e2da2da36158c0dde01fa3f
-SHA256: 308f3b7e9fea62d50bb8b2718a9d6a7c3c69ff9c3cf65a94c2029dc3246fff79
+Size: 24446
+MD5sum: 229e16f3962c1d6c106f1d89407d6438
+SHA1: 4e2491a723111f12492107379d0ad6a0cd099ff3
+SHA256: 90d887faf4eeb210f4c320b3fa451c53e96f544a67b876d426134b8f6f69968e
 Description: Network based protocol fuzzer
 
 Package: doona
@@ -330,10 +330,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/elpscrk_0.0.0+53caddb_x86_64.deb
-Size: 150752
-MD5sum: 1dbbfb305cd4c7208cf1f263955ba9f1
-SHA1: 2ea0d985ee45445daeb6d8087a044e173587ebbb
-SHA256: 853f20b64b6213947cad2aacaad2ec2e66d11085eb3a24b95c6a2de8ca834b60
+Size: 150764
+MD5sum: 6f727893506cdf4badec97c706655eda
+SHA1: afb757dce0fc0485791e39b1cd3eab5f520aec83
+SHA256: 96be1b619fd5ced3b12dbdf757694fd6e5e7bd4658323c3048d02f5fa65a7db4
 Description: An Intelligent wordlist generator based on user profiling, permutations, and statistics. (Named after the same tool in Mr.Robot series S01E01)
 
 Package: elpscrk
@@ -354,10 +354,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/eternal-scanner_2.2_x86_64.deb
-Size: 21644
-MD5sum: c3fa65ef77b23ef81966390e82f4d91f
-SHA1: 31259aead5439d636e48f98ea6b5dcb9f67546f5
-SHA256: ba2a8f46ece64443ebdf1c647266fed75226d3f9b6c982cff6570029d36f65d9
+Size: 21640
+MD5sum: ba8dd63c05736c179a382a3229379650
+SHA1: 5688da388ed7dceea077b5ede78b65b3b6dcc408
+SHA256: 35d0b94af40f4b8fc6d44d54aa53faccce72ba50ea44f0b832c4a9e96759da7f
 Description: An internet scanner for exploit CVE-2017-0144 (Eternal Blue) & CVE-2017-0145 (Eternal Romance)
 
 Package: fbvid
@@ -366,10 +366,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/fbvid_0.0.0+3786551_x86_64.deb
-Size: 1744
-MD5sum: a6b41169b5cf1cd772f3da758c78016d
-SHA1: d5c5b634e7184f4c666c27f64548ac24909233f3
-SHA256: b097790ffc777661e14b8747b5267efc0288e7f88473f58bf36dabad4fd38175
+Size: 1740
+MD5sum: c1c5101633f697787f3581f51d04da2e
+SHA1: 86eab1a124bea00d8db11a67f1c340a4986c2bd3
+SHA256: 8eeb12ed150d7e7189d8435b5b72240bd02587248b65b833f51f76c5f6b2d567
 Description: Facebook Video Downloader (CLI) For Linux Systems Coded in PHP
 
 Package: fbvid
@@ -390,10 +390,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/fuckshitup_0.0.0+91e555c_x86_64.deb
-Size: 9038
-MD5sum: 5e131b45fa679fb5f16a1e0ca9bb32d9
-SHA1: bdc33b3df2114b78da00d82467b2194e708b5396
-SHA256: b83f8e8a855a681ed42172249e6b2569cc5e209b4f8739471a6241834160b9a8
+Size: 9042
+MD5sum: 5a862ff8e217fe5e9d5e62dd16eeb7ab
+SHA1: bc86c1e80b8499506e79e190ca440699a1ec8236
+SHA256: 25877f996b60779463c561cb2f30ad924abecdfd5814c7bdca5ec0d5ced6deff
 Description: php-cli vulnerability scanner
 
 Package: fuckshitup
@@ -414,10 +414,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/gemail-hack_0.0.0+34d9ba2_x86_64.deb
-Size: 2182
-MD5sum: 3d9e45cf1bc4ac7043fa90aa46394d8c
-SHA1: 0bc8bfa2153dbb1d561a31f8a6a17f19bdcadd99
-SHA256: 9d791cfbeebe044a96e8d7cef7a54df55ab0111b660e963100c137e496134386
+Size: 2184
+MD5sum: cac40303a8de4761cbea0bee9e5c3cef
+SHA1: 6629475a88b06dc672b49cb6809254817d3bdb81
+SHA256: 142b6c3bb682eeede1f7fed5961eee8659be5ca7059441a182ce7e6b5e92f715
 Description: python script for Hack gmail account brute force
 
 Package: gemail-hack
@@ -438,10 +438,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/get_0.0.0+14b0bc3_x86_64.deb
-Size: 1480
-MD5sum: b5595e1c7754309c917b5813aa15e5a7
-SHA1: b874a02b34a0a127499604da7df278422c6a6d62
-SHA256: 1e432531e1f9fc3f44dd30db7ab2e91bbc24dde35fd2645f5dad24a9e8504b61
+Size: 1476
+MD5sum: 4656ddb37df1226d3ac403763df54ac8
+SHA1: 10888d9dcd022c1bdcafd4972082bad8129cf2c4
+SHA256: c666c5e30a948a71eea87aa6a6cfdc32bd491ddd6516d3c7c71545ce2d512dec
 Description: Get is a simple script to retrieve an ip from hostname or vice-versa .
 
 Package: get
@@ -462,10 +462,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/ghosttrack_0.0.0+a5cb8ad_x86_64.deb
-Size: 234500
-MD5sum: 19ea28783799064828f7971742989127
-SHA1: b26f3c1e0a71d74010c555498d8e8b4bd302096b
-SHA256: b322435291c1addff62f7eaf826a66545eb3c57bb6e56845104a6d082a4d0902
+Size: 234504
+MD5sum: 36d998fc55c17d31d162bca109bc3cf2
+SHA1: 9e4b065abd161d939ade2bcde7e0553d9a56ae11
+SHA256: 5ff4e76e566523f3c0835e0c330154a78ed3eaa13911218620bdf03493539936
 Description: Useful tool to track location or mobile number
 
 Package: ghosttrack
@@ -486,10 +486,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/goblinwordgenerator_0.0.0+6afad56_x86_64.deb
-Size: 2109334
-MD5sum: 34fee9136c94a89947703683197011d1
-SHA1: 50f504deeb3622563837753cbc5df0b0b4e6056a
-SHA256: 0e761b8446e5be7f0b34b9121ccf163e27585f14619414dbb825162794d0c5de
+Size: 2109340
+MD5sum: 7412ac09dfaf2706d75fb8657ca8b572
+SHA1: 5d5ea7f5deaed65db7a7963d512e9e0c4a925ef2
+SHA256: d457be9aa69287ade75f65e655f1e022aefc0a4085d37a052a6f4d4bee4aa077
 Description: Python wordlist generator
 
 Package: goblinwordgenerator
@@ -510,10 +510,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/hammer_0.0.0+e63fbd7_x86_64.deb
-Size: 103962
-MD5sum: 96a3b92390de895558d085f8ab9b2a09
-SHA1: a7c285c47a1d8d472eb2a296973d0a9defb5d25a
-SHA256: 5957f2c43411316c6940b103cd733cd0c19bc6decea637e41834408a707122c6
+Size: 103968
+MD5sum: e8d87535ef06772151221e876209fdf1
+SHA1: b6564b93315eb25d65c22ebd54ad88034343139f
+SHA256: da65fc137a1f1255d98d0bd2e50edd83c36af844202e24471a9fc8debf7d330c
 Description: Ddos attack tool for termux
 
 Package: hammer
@@ -534,10 +534,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/holehe_0.0.0+14da70f_x86_64.deb
-Size: 49558
-MD5sum: 7b4996f5712af4a5d55a73498e65cf58
-SHA1: 03e4a5bf56320bc8fddcd27353e11820bde85620
-SHA256: cbcd1b05ec29b2cd951144414f26b3f7fa0963fe274600d266d5f28bf0d87207
+Size: 49554
+MD5sum: 9b7f02faab4bdbb75ee447756f83f988
+SHA1: 5906b07bf4b7da8f8e8bb9902c7c84dc5f81aae6
+SHA256: f936b3b3245be5134ce83c49769f3e0270b57c5e95ab2f6e108d4380ddbbfbdb
 Description: holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.
 
 Package: holehe
@@ -558,10 +558,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/ht-wps-breaker_0.0.0+e218bdf_x86_64.deb
-Size: 18876
-MD5sum: d169d7abf9da59dac8dbfe363c023aba
-SHA1: f5ca1846c95c943ae219ebfb54618b16911db5e2
-SHA256: ed4c5ec59205b4e64bcd45d5b3f7e4a122151341b3fbce5f00e2c881a76aaf4d
+Size: 18874
+MD5sum: d1d6f8ad588d9d64bd346e99b6e4ccb5
+SHA1: c4dec49bb6a52b33ad54dc7eeec675db6392e263
+SHA256: 6da2251465fe24c50c1c63fc29dbae4b5e18719a4514c17904fdb07aa035f8f5
 Description: HT-WPS Breaker (High Touch WPS Breaker)
 
 Package: ht-wps-breaker
@@ -582,10 +582,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/hunner_0.0.0+5e46a45_x86_64.deb
-Size: 7608
-MD5sum: e94a3da2a0c43652429dcf053abf5d50
-SHA1: 0e70b27259358e694d3962659df1107b16da637d
-SHA256: f14c9a1cdf9d979c0d15481d379253e3e5d0a3928a95ef60840a11d6dbb0b1cd
+Size: 7606
+MD5sum: 1745e9cdf432c4f88120216f20965fe7
+SHA1: 6857770bfe787fe915b35602b90a4888991c0cf1
+SHA256: 0d42c15f0799e43b013189986ef9297eaaf046e199358295cef9a9c839548a4c
 Description: Hacking framework
 
 Package: hunner
@@ -606,10 +606,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/impulse_1.0.0_x86_64.deb
-Size: 299432
-MD5sum: f92be9a9af982eb6cb2d9376b573a9d9
-SHA1: 071ed5493485aa6193a34d2b7c0e7e91f7a5ab45
-SHA256: 8b0babbd3c31ef26cf379d28df49ebc4f94808d91132bd3580cb870addf6d2f5
+Size: 299380
+MD5sum: 3595aaffa5a6a669cb81418cb56d19c6
+SHA1: 01efdeeec51dbac48dd2be0b00b0c58caf8c5a51
+SHA256: 189be4ae352f93e73e09c1d0850d819e3c1ec54cae85a3f6a488ece525bfeca5
 Description: Denial-of-Service ToolKit with multiple attack methods
 
 Package: instareporter
@@ -618,10 +618,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/instareporter_0.0.0+c8e1527_x86_64.deb
-Size: 28848
-MD5sum: 220d0451d17c47287c3e7b8b1f764002
-SHA1: 8393e1c3ca27e2261f7265ad890791150edaf3c7
-SHA256: b92c1047fdca87af9d6d0f29d6354b209bb685603f7bd43f08807440f29769b8
+Size: 28846
+MD5sum: 1097b04259ae1b1cfa63b0b73c56f9d4
+SHA1: 77e0dce20e5bc49fb35c6717e94a9bcc2a90d0e2
+SHA256: 83467cb2c58059a7d604ead3514f4f8b9bdb944fb5a1cae3a67e390525ab22d6
 Description: Instagram Mass Reporting Tool
 
 Package: instareporter
@@ -642,10 +642,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/ip-tracker_0.0.0+728535e_x86_64.deb
-Size: 10560
-MD5sum: d524538c1b0bbee3f07173a41d47aa57
-SHA1: 343fefd0b2d1e2811aa5297582bf5db1faaa54e0
-SHA256: 15a31858b3f14f5599a43ca44774dc1a473f16049a2ef92757e37c367b033298
+Size: 10566
+MD5sum: a352e6fe1718cbe20f4e62dd8c4f09d5
+SHA1: 37465911d271bcd9b030f789bb89e220d92fe5c2
+SHA256: 61d16c1776243756a695e5990487ed35f26f4ab64b134a4993852e8d9e198baa
 Description: Track anyone's IP just opening a link!
 
 Package: ip-tracker
@@ -667,9 +667,9 @@ Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/ipgeolocation_2.0.4_x86_64.deb
 Size: 20190
-MD5sum: 8b00bc30162e9618fefa85c800c0764e
-SHA1: 9ae68158d930b9263db017ac859bd5628523ed5c
-SHA256: ef703fb53a328f510ffb5df8101cacdac884b58b46ad59c82b79f70943483dc9
+MD5sum: f683bdba6062f246e617ca4c5cc575fb
+SHA1: ad7cb2c26dda506165428c9bc5207816c54bbb35
+SHA256: 131fd69832db6f6d4f9f0be6b3bac80d57bf5be4bc0e4fc5a88b676f1cd5f679
 Description: Retrieve IP Geolocation information
 
 Package: killchain
@@ -679,9 +679,9 @@ Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/killchain_0.0.0+fef616f_x86_64.deb
 Size: 4204
-MD5sum: 4bd0253733c9867a8cc3c996750d8e35
-SHA1: e91938ba9cbed6f6ed655cdaa590734e633f0461
-SHA256: df67df617c5a092a6e54dbf12a04425c3baaa0bcbfa26e06c10d4f065e83c516
+MD5sum: 20862046fa490ea06dfbd25f8b7b22ff
+SHA1: ea85d17f068d86b5458b6a00f014b017a60b2bc0
+SHA256: 3f5b22a0d03e1593547a9712471a1d174a3964f715397cf5b394b56488fa7ec9
 Description: killchain — auto-packaged by termux-build-init
 
 Package: killchain
@@ -702,10 +702,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/lalin_0.0.0+ab55979_x86_64.deb
-Size: 18210
-MD5sum: 8212812368bae331971742604d802ef6
-SHA1: 6300ed6e45c4c3f1e3b9dd1d2f49e2519a0e64f8
-SHA256: 1d2b905e610ad57a17a7a7ae3f758b31c9790d04b3286b21ffc7a0ae98042933
+Size: 18206
+MD5sum: 592e61f3f0478456d1e2fc23f6fbe85b
+SHA1: bbef632ccded21c415d65a4cf5c977647016da06
+SHA256: e85480474eb92e35eb6da288916d459ecad11c895e9690b79c7187375a350874
 Description: this script automatically install any package for pentest with uptodate tools , and lazy command for run the tools like lazynmap , install another and update to new #actually for lazy people hahaha #and Lalin is remake the lazykali with fixed bugs , added new features and uptodate tools . It's compatible with the latest release of Kali (Rolling)
 
 Package: lalin
@@ -726,10 +726,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/lazymux_0.0.0+3b4e747_x86_64.deb
-Size: 198452
-MD5sum: 489223b38b18bc55cd98b0b36adf7dff
-SHA1: 0bbdc15c57d43ced26383126ebb5e278feb1164a
-SHA256: 29aff30f0920c75be2cfab863d2cfc2096f33428b309cecfb0c797b061c63695
+Size: 198458
+MD5sum: 47d2e20b71d3cfcbf363ba4cab639009
+SHA1: bbf322e195303ac27703b69ed157a9ffa8ad98a8
+SHA256: 37203bc1a70fd3141abe5ff6148d6393a59e3add13c0ca1acaf0ecc30cc5b5d6
 Description: termux tool installer
 
 Package: lazymux
@@ -750,10 +750,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/merlin_1.1.2_x86_64.deb
-Size: 66776
-MD5sum: 53c106f6fd90c0ccf04b9a40d7ac3bd4
-SHA1: ee9d344be1760552b41a81cd6b9d0889cbc03a08
-SHA256: 22cc48533332d45fe05015360eb522bd5d1c44172f784bb4bcf235c165b99a65
+Size: 66770
+MD5sum: bacfa1c1e52428e444fd51903e913d3b
+SHA1: 560754dae76589ac4ca927b428c33df387997569
+SHA256: 5e6470966fe9dccc176523a095de34d6bc03c17894a648b254d5391bd72b9b39
 Description: Analyst website vulnerabillity scanner
 
 Package: myserver
@@ -774,10 +774,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/myserver_1.0_x86_64.deb
-Size: 100638
-MD5sum: fe661a424116f0a694fd5e8a45446135
-SHA1: e60449de8f333ba01a766b80294bd9bf39cc945a
-SHA256: 7833f9ed136edef9888c1eaec98ddcc457e330c2401c240373c08d440632f832
+Size: 100656
+MD5sum: fde4a1fd64c1e4fc8fed633f488aafa1
+SHA1: 87b32dbce745437a3a81c6538546f2081e3d33ae
+SHA256: 11aa6ef12ddef715f91b9c11f2a0ad722931f2f9557c300884e200c28e747ce9
 Description: myserver — auto-packaged by termux-build-init
 
 Package: orchat
@@ -786,10 +786,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/orchat_1.4.6_x86_64.deb
-Size: 1588874
-MD5sum: e297dcec18ea4772b9ab046baf460637
-SHA1: 8d5d7d5fdd9fe27dc77c6b7b05b2d8838d0e5c46
-SHA256: ae04fabc1ed130bf3a77e89030b0bcbed7a488e2edfc068d95893efe1d2de514
+Size: 1588896
+MD5sum: 39eb7c3a3984e78b85dde8b4a9a823dc
+SHA1: c1559f9ddd9d7b44af454726277f31b948d6a001
+SHA256: 2f67913b70e9b6545e69f97832182904358ababb437e56b0210012b115fbb314
 Description: A powerful, feature-rich command-line interface for interacting with AI models through OpenRouter.
 
 Package: padrelivio
@@ -798,10 +798,10 @@ Architecture: x86_64
 Maintainer: @enrilinux
 Installed-Size: 
 Filename: pool/main/padrelivio_1.0.0_x86_64.deb
-Size: 1782
-MD5sum: f77e90fe78fede103dedac2fac05b33e
-SHA1: 1e4e0c289ecbd52fbc8e54eaf8170dc0c79b69b2
-SHA256: c3dc41d3d3f30feba50b94ba5260d1aedb0d3834e192dcbf1309927a3f3732f8
+Size: 1780
+MD5sum: caf6cd69a00a63d0708fedae525f407b
+SHA1: c80095f728174d70ccc36947de79acc875e702bf
+SHA256: a43600df20b3fd9d7dd105271e5b40cb31942afdfc850db2840a288e6baa0862
 Description: ASCII art of Padre Livio Fanzaga
 
 Package: parsero
@@ -810,10 +810,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/parsero_0.0.0+e5b585a_x86_64.deb
-Size: 11812
-MD5sum: f0b4d7def734a8a55da776df0315587a
-SHA1: 6a767e6feddadce5161589d8c5bc5197d62df42e
-SHA256: 914aa39b9df73cc914d53ce3194f9ecf23a3b7b183de6b53258a4733d92fe90a
+Size: 11820
+MD5sum: 2134bc039d4f51d260653025a1b34a31
+SHA1: 541d5c81c19a9f00409a2d6db22f87a5488e3a73
+SHA256: 0c9d96f0270f2b69d0e0d777e1309337aa0ad50b8af78eb1c7306369e6f528a8
 Description: Parsero | Robots.txt audit tool
 
 Package: parsero
@@ -834,10 +834,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/photon_1.3.0_x86_64.deb
-Size: 25418
-MD5sum: dca69d0f247ac21f0775e3f66f3a6d5d
-SHA1: 4a01cee418c8928c44a37bfd557dfe6ffbfe3ce9
-SHA256: edefa0dcdb2ad5457b204be61c5ab660e0cf4199239b04e58f46479dbfe11abf
+Size: 25424
+MD5sum: e690aa19b6b04b731fa41714c1894696
+SHA1: 73b47446bd9c26fe500c12d76545582ec6213ea2
+SHA256: 5a07daf347ae5552e33e48c7c52b9dfcfecb01a46da2657e48db8c69d7335892
 Description: Incredibly fast crawler designed for OSINT.
 
 Package: pymaker
@@ -846,10 +846,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/pymaker_1.0.0_x86_64.deb
-Size: 2336
-MD5sum: 91011f7a57cf8065597bcebb0ac899cf
-SHA1: a72bfcf2add70f9cc5ac7232b3169c51c578c0bd
-SHA256: 5d3e4db3626c05591cc00f03adb473a7eed03d45eb8ff69b97429d08dbd3adef
+Size: 2338
+MD5sum: ec430653f45b7ea935047f1af28f8afc
+SHA1: 9ef24d94fb5d6fc428000083336d3a8df73235e5
+SHA256: fb878c7e3c813ca36f22dccaba53b5eec4cb4edcaf1917980ed8c3e6580c2533
 Description: Simple tool for create python script
 
 Package: red-hawk
@@ -858,10 +858,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/red-hawk_0.0.0+fa54e23_x86_64.deb
-Size: 22642
-MD5sum: 9b25fa92869b902a53d4cb79457c5eb6
-SHA1: 303acc448b7b15b6fe1d00fd957befd1238707fa
-SHA256: dda9cab4927367a6b93f18e4fa9f26e6755231707e7636f147ab5328d0cad3e4
+Size: 22646
+MD5sum: 69a94935246ae8352d3883369cb98c35
+SHA1: 932f759efc164f8951dc5b6f3d9097a67e35b3f1
+SHA256: 2feadaaee9566b7ee038b4b533d8eb59653937ddd846e2d5e70cfae0991bcdd8
 Description: All in one tool for Information Gathering, Vulnerability Scanning and Crawling. A must have tool for all penetration testers
 
 Package: red-hawk
@@ -882,10 +882,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/ssrfmap_0.0.0+69103b2_x86_64.deb
-Size: 4493308
-MD5sum: 33c4d35962433f3f50e6098f0c03efe0
-SHA1: 410c837129b8976ac81d3562f18f776ea9d1413d
-SHA256: eeee40a160770cb9ab4793f0389a7dd4cbf63f9abc336907932d88ead4d800a1
+Size: 4493378
+MD5sum: ba54c7e2d982ffee17365abbe5377d9c
+SHA1: ee90305bb1483324d9cb7886dd8dddb627f263b4
+SHA256: 122ae8830225055b74d46e34d97583e1404883ff4d48d7842a0e2f48f619eaa6
 Description: Automatic SSRF fuzzer and exploitation tool
 
 Package: ssrfmap
@@ -906,10 +906,10 @@ Architecture: x86_64
 Maintainer: @djunekz
 Installed-Size: 
 Filename: pool/main/tdoc_2.2.4_x86_64.deb
-Size: 51014
-MD5sum: 1783fb93b910107a7783600cfae7572c
-SHA1: 10f6ed0b4431f3e3e06a299b7d97dc76dbba892d
-SHA256: 497a361591a0e69c6d063235831a1d246f0585d75e568a773d81454b4660c84f
+Size: 50996
+MD5sum: b30d7932a5988e41af31db0998ee35b4
+SHA1: a85f10f91ec1880ed7e405807961111a0cd05b1b
+SHA256: 5884a707ba41a4fc175a64b4246fc144493364713024b6747b15bceb487ea1a7
 Description: TDOC - Diagnostic and repair utility for Termux environment
 
 Package: termux-ai
@@ -918,10 +918,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/termux-ai_0.0.0+7e1b8ff_x86_64.deb
-Size: 5796
-MD5sum: 87f6a41ffb4ffb20d83d5ca71b7d6159
-SHA1: 59a7cf23d9f7146a302ef141e5d7a5f55db36c6f
-SHA256: 20c2b93015758740283290521f20dcc9737f04a4cf7623ecae008c7f2402c170
+Size: 5798
+MD5sum: f887a14f7733af06e80b561f2e778cd7
+SHA1: 4ff796ef9ac5b04243e83b8d649fcb11dda3db12
+SHA256: 4120aefb11c5661f020b09b8e3a00c3e1e1c9d1d44c7eb5e0abbdf36310392c8
 Description: Interactive AI tool for Termux with 10+ providers and 50+ image models ✨
 
 Package: termux-ai
@@ -969,9 +969,9 @@ Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/termux-sync_1.2.3_x86_64.deb
 Size: 54658
-MD5sum: d4d9aa3337fb3b0dd65bb0f593d1d34b
-SHA1: 5620db67b9b0b513709c665c71e74be01b5851c8
-SHA256: 76ed44b55c391384883faff208874854f83f215d1be7199697bd1a65e048e504
+MD5sum: 692eb502d7e0f3fe9016df5fa4a65e9d
+SHA1: 35e3df4bbddb6e2b6ccab7398aeba6f9648127fc
+SHA256: 83fdefea69892ca1adf0b2d21cb95decee5085d6614747594319e9d5ccfbf45c
 Description: OpenSource Backup and restore your entire Termux environment across devices.
 
 Package: termux-tui
@@ -980,10 +980,10 @@ Architecture: x86_64
 Maintainer: @opsonusdh
 Installed-Size: 
 Filename: pool/main/termux-tui_2.9.5_x86_64.deb
-Size: 3544802
-MD5sum: 758da3c2105a49c0fcba10c0b4787d9b
-SHA1: e8f5544c9860cc77e4d5b2bf749f9b35b1c09ba7
-SHA256: dda2f773bb6f468679988978cfac930c59bd97633ab1b07ceb65c4fce41fa1ab
+Size: 3544698
+MD5sum: 6ea33a3d5c996e74f2e740756190a31d
+SHA1: 8e8b762af646bbfd2e2a4bd6d8ab3c0686080747
+SHA256: 11391585fc673831613e8c307e8ebdcfc669b80f0699daba03ef4aabff78bd6b
 Description: A futuristic Jarvis-style terminal dashboard for Termux
 
 Package: termuxalpine
@@ -992,10 +992,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/termuxalpine_0.0.0+6c5d10c_x86_64.deb
-Size: 3046
-MD5sum: 9e2158d7543e2d03ef881bf482c020bc
-SHA1: 283660166afbcf6f480b17b1a3ebd765b092bab7
-SHA256: 395f6531cb161ceb89eda0aa18fe603ac5bba4cc1aefc9feb568b550d8ff22ae
+Size: 3044
+MD5sum: dc4367d2001e0dcd362523bb777d25cc
+SHA1: 6dff7e3953f7dcfcada3192414e550870526006e
+SHA256: 6d55dd29c196a05b8aa7eb5e0f636ce63eb3338b205acd22687201396c1ad656
 Description: Use TermuxAlpine.sh calling to install Alpine Linux in Termux on Android. This setup script will attempt to set Alpine Linux up in your Termux environment.
 
 Package: termuxalpine
@@ -1016,10 +1016,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/tuifimanager_5.2.6_x86_64.deb
-Size: 129482
-MD5sum: 96df387ceabf1855565aec343ef336ab
-SHA1: 26eb284fdfacaec7dad863bf325e61f8aad37b9f
-SHA256: 5c71822b7ab69fedc95b024d5673b2536abbfe19e3d64996d1489bfc2e3cb2e3
+Size: 129470
+MD5sum: dfbbb8f0258fce4f7910c23eb0ad6160
+SHA1: 2c249b175055ef19201ffd54d34b46dab6ef9c77
+SHA256: 9925f7b9d8fee87078eccecc145ecd357f0b593fc0d93c514e623182edb224b5
 Description: A terminal-based TUI file manager
 
 Package: userfinder
@@ -1028,10 +1028,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/userfinder_0.0.0+a08a9a6_x86_64.deb
-Size: 4106
-MD5sum: c2dd50483addd0b926314c1fa4b7691d
-SHA1: 1bee060f896dfe97d23a41def7b8a4f72a7cd4ee
-SHA256: 8024425dc14c5993ee285f39b39ab7dcb3c03249e6fe098807d486fdaa197d9d
+Size: 4112
+MD5sum: ede66979694404f078bf050b3aeb324e
+SHA1: faf8101a85c714396c7389af5ccba6c1ef08973d
+SHA256: 7fb82fb448d94fce5338fddde082e981b87a1bd925753fa83afe1370c9112254
 Description: userfinder — auto-packaged by termux-build-init
 
 Package: userfinder
@@ -1052,10 +1052,10 @@ Architecture: x86_64
 Maintainer: Djunekz
 Installed-Size: 
 Filename: pool/main/webshake_1.0.2_x86_64.deb
-Size: 3724
-MD5sum: f833abe6b8ff63743a5abed70bb22fca
-SHA1: c0cc9d6f9aef8129fa09026d013092f18f42e17e
-SHA256: af2ee757bf5f284d886dfdc05cbf24c435e3d4d14dbeb5a7824129782efb364a
+Size: 3734
+MD5sum: e261cb0c24717522fb8d985372ca5061
+SHA1: daec2c576c3cfbbc79731902abf8ef657a8da8f4
+SHA256: ef085e404f95c0c51d2e3dec1a859e799afef22485a0d087afbbb72f13f0d030
 Description: Scan vulnerabilities and analyze websites
 
 Package: xeuledoc
@@ -1064,10 +1064,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/xeuledoc_0.0.0+8a500d1_x86_64.deb
-Size: 14574
-MD5sum: 2f7aec3aef38a92af5073b2ab1c0dca8
-SHA1: 45c54346eca31bd25602b0985023f20e736848c2
-SHA256: 5f69319e2d9351a73d4ef3cb8c90dc8f0ecab4157d4ef41fa2480bed2a080649
+Size: 14578
+MD5sum: 5a905b42a4ad9e4c2dd37e42f8c2a6c7
+SHA1: 02a2b6b0b127a56cfe88f86edd7f3c4ad2555636
+SHA256: c5ad54aee8a628699beb925f2332632d4a391fed03d25fcd04d3b695971fe93a
 Description: Fetch information about a public Google document.
 
 Package: xeuledoc
@@ -1088,10 +1088,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/xsstrike_3.1.6_x86_64.deb
-Size: 46948
-MD5sum: 92604d308f969bd8acc648db8f6f4145
-SHA1: fead14cf76c543607732faf813e3bacdab713698
-SHA256: b0312920bc7fd0727c26e8aee8a4278021a6095c4cad70f24e01efbf69c8bc8c
+Size: 46964
+MD5sum: 7260580bfb9eedcfdf8970e733f9dfb5
+SHA1: 125661c337756822f8a07bb3eb5b646920d338a6
+SHA256: da35720fa5c41d48c8908543151b9d148bc2db5d9a41078c3a13b29c84734bc5
 Description: Most advanced XSS scanner.
 
 Package: ytfzf
@@ -1100,10 +1100,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/ytfzf_2.6.2_x86_64.deb
-Size: 32110
-MD5sum: a6e745d99e9d32b34b20db36a194d0c5
-SHA1: 0626fa22acb86f79dd2b730e7b6b9fc91f92b711
-SHA256: eecc463420be4278d3fa6bf6311f30ed9400b29a9e1eb4d9e1c6b2b73539a03a
+Size: 32114
+MD5sum: 126c32c384cb969eb032f4763059a323
+SHA1: 9845e6dd86f9f61e9da3080b7d89b5a628be9ef2
+SHA256: 91448f67f42b14fdb398ff98ca2090633d0d114ed2c450696b28eebe6a125da7
 Description: A posix script to find and watch youtube videos from the terminal. (Without API)
 
 Package: zerodoor
@@ -1112,10 +1112,10 @@ Architecture: x86_64
 Maintainer: @termux-app-store
 Installed-Size: 
 Filename: pool/main/zerodoor_0.0.0+e287b64_x86_64.deb
-Size: 6212
-MD5sum: cf8ab36aaabfba4d4df4c117c0136787
-SHA1: 258aeed1783da32090cf8fbf46b8562bb53da9a1
-SHA256: 4c6d2892db77375dfe9ac02fc72bb89de91f8efbe9cdd2c83d5af9711c1ee959
+Size: 6206
+MD5sum: 1d2d4dd71d57bdd36c76de8bf6535499
+SHA1: 6fd9b11e905bf591dca9ca1c5f33179fbf747e8a
+SHA256: c48eacdb646c53b0ee76db051b47e1760367d5b3d3ea1a1a881820821258da8d
 Description: A script written lazily for generating cross-platform  backdoors on the go :)
 
 Package: zerodoor

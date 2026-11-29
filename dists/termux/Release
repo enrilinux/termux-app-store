@@ -5,22 +5,22 @@ Codename: termux
 Components: main
 Architectures: aarch64 arm x86_64 i686
 Description: Official Termux repository by @djunekz
-Date: Sun, 22 Nov 2026 09:25:08 UTC
+Date: Sun, 29 Nov 2026 09:54:46 UTC
 MD5Sum:
- c7a5f545d4c4ecaa02a54723a13d26e3 28235 main/binary-aarch64/Packages
- 0a9190f374ae4cd66a00310addf877a7 10753 main/binary-aarch64/Packages.gz
- 2ca6152726478ad3b9bb01650850be6d 24651 main/binary-arm/Packages
- 14d4d438878fc07ff555f71547ece676 9579 main/binary-arm/Packages.gz
- ead22bd99522250511dd04287b2d878e 38494 main/binary-x86_64/Packages
- 81440ce034106b611579b54c86e1e148 13174 main/binary-x86_64/Packages.gz
- 39b9cb4185a0acfef8b84ae6502be5fa 24773 main/binary-i686/Packages
- 84b3113368cf05620d7f78c874bd1111 9587 main/binary-i686/Packages.gz
+ 1897a3a912144edc86f3ed46e2a88047 28235 main/binary-aarch64/Packages
+ 783f0d7b543cad949f4895f5b5025c29 10756 main/binary-aarch64/Packages.gz
+ ce25e40c2fb93c5a6575e38884e9b605 24651 main/binary-arm/Packages
+ 55c0c3822c755222eb2b0b322cc14a0f 9571 main/binary-arm/Packages.gz
+ 19ae3c770eeee24a67af4e0ecf092b6e 38494 main/binary-x86_64/Packages
+ 96d181311dae22247a0c3283279abd8d 13178 main/binary-x86_64/Packages.gz
+ 58470177e85d287fadb61944a1e86a2e 24773 main/binary-i686/Packages
+ 528e5625713c2f5c115eef1f30921680 9600 main/binary-i686/Packages.gz
 SHA256:
- 69e82d4a04faa5f6f8561b0e5f843e8ac928d072415d270c3d0a2f3eee280abb 28235 main/binary-aarch64/Packages
- 572d26c571a40e87cffe06f476843f8164859d7cf97373597c19159f991c4d6d 10753 main/binary-aarch64/Packages.gz
- 860ac622e81187cd9b2abe68ad7626a2bf4d672e455b7754567adb30bb7f7194 24651 main/binary-arm/Packages
- 7536814f7f0631a9d70d37c6d97f779057d31be9d3ca87904816608932da0867 9579 main/binary-arm/Packages.gz
- a11cd98f3912e76d2e01731145557a5549cec2c317d924441bc74c2e83704753 38494 main/binary-x86_64/Packages
- d1bd5869ee0e4bcfb7e450ada8f42e3b4a9228566845ef0dae69b2bbfe335391 13174 main/binary-x86_64/Packages.gz
- 68a44113c6ca957f4649403efa005c438786dfc376523aa63f871c6e7aa3085b 24773 main/binary-i686/Packages
- 22f5ab7fe5b97051e1acbd86b9d54340eb041e557f6d94baea2fdd61f9e8017b 9587 main/binary-i686/Packages.gz
+ 62c8b2fd87f1b49a8a1344f6c3891c8eebddef027e80076ad9fa60a0af8b01c0 28235 main/binary-aarch64/Packages
+ 419a2870476c19c7969b5deb28ab391fc4556d80fdbd62281990579fa18043dc 10756 main/binary-aarch64/Packages.gz
+ 4edeb7934480a547d160738d092bda538c55020f168192cac2d1f33d4c15e00d 24651 main/binary-arm/Packages
+ f8aee7692fea2c8e473f02503484c08374b86afd74f3e54d75307f9130658d47 9571 main/binary-arm/Packages.gz
+ 66034ee9914967971c0b674b1e0b49aed649510d83a0b6b95013f0c8528e30e8 38494 main/binary-x86_64/Packages
+ 704a1d10afeeefba10f9da97439d43d8d5be773a88c06ee2a0d443ab073012b6 13178 main/binary-x86_64/Packages.gz
+ 3e7247b6d7eb154b49dbfc09aebb38d3b2c2ab053d06201b33e69ee1bba88fef 24773 main/binary-i686/Packages
+ 1d0fb51d6ebda1c246768450254e26c66d971558332f7db5b839d93bd293f710 9600 main/binary-i686/Packages.gz
